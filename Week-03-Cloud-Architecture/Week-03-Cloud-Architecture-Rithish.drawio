@@ -1,0 +1,60 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Fc-SbExk8mfrUzNC1qIn">
+    <mxGraphModel dx="1114" dy="997" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="IfBq6FYBByYDGFH4tFrk-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=23;fontColor=#1B1F24;fontStyle=1" value="CLOUD ARCHITECTURE FOR ONLINE SHOPPING SYSTEM" vertex="1">
+          <mxGeometry height="30" width="720" x="80" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="IfBq6FYBByYDGFH4tFrk-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=20;fontColor=#1B1F24;fillColor=#99FFFF;fontStyle=1" value="&lt;div&gt;CUSTOMERS&lt;/div&gt;&lt;div&gt;Online Store Users&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="IfBq6FYBByYDGFH4tFrk-14" edge="1" parent="1" source="IfBq6FYBByYDGFH4tFrk-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;strokeWidth=6;" target="IfBq6FYBByYDGFH4tFrk-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IfBq6FYBByYDGFH4tFrk-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1;fillColor=#99FF99;" value="LOAD BALANCER&#xa;AWS Application Load Balancer" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="IfBq6FYBByYDGFH4tFrk-21" edge="1" parent="1" source="IfBq6FYBByYDGFH4tFrk-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=6;endArrow=classicThin;endFill=0;" target="IfBq6FYBByYDGFH4tFrk-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IfBq6FYBByYDGFH4tFrk-22" edge="1" parent="1" source="IfBq6FYBByYDGFH4tFrk-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=6;" target="IfBq6FYBByYDGFH4tFrk-7">
+          <mxGeometry relative="1" x="-0.8182" as="geometry">
+            <mxPoint x="370.91666666666674" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IfBq6FYBByYDGFH4tFrk-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;fontStyle=1;fillColor=#FF99FF;" value="WEB SERVER&#xa;Amazon EC2&#xa;EC2 Auto Scaling" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="IfBq6FYBByYDGFH4tFrk-30" edge="1" parent="1" source="IfBq6FYBByYDGFH4tFrk-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=6;" target="IfBq6FYBByYDGFH4tFrk-12">
+          <mxGeometry relative="1" x="-0.8148" as="geometry">
+            <mxPoint x="230" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IfBq6FYBByYDGFH4tFrk-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=17;fillColor=#FFFF99;" value="DATABASE&#xa;Amazon RDS&#xa;Customer &amp;amp; Order Details" vertex="1">
+          <mxGeometry height="80" width="180" x="140" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="IfBq6FYBByYDGFH4tFrk-28" edge="1" parent="1" source="IfBq6FYBByYDGFH4tFrk-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=5;" target="IfBq6FYBByYDGFH4tFrk-12">
+          <mxGeometry relative="1" x="-0.8519" as="geometry">
+            <mxPoint x="610.1111111111111" y="840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IfBq6FYBByYDGFH4tFrk-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;fontStyle=1;fillColor=#D5E8D4;" value="FILE STORAGE&#xa;Amazon S3&#xa;Product Images &amp;amp; Files" vertex="1">
+          <mxGeometry height="80" width="180" x="520" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="IfBq6FYBByYDGFH4tFrk-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;fontStyle=1;fillColor=#FF9999;" value="BACKUP&#xa;AWS Backup&#xa;Data Recovery" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="IfBq6FYBByYDGFH4tFrk-13" edge="1" parent="1" source="IfBq6FYBByYDGFH4tFrk-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;shadow=0;sketch=0;followTerminals=1;strokeWidth=6;" target="IfBq6FYBByYDGFH4tFrk-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IfBq6FYBByYDGFH4tFrk-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;fontStyle=1" value="A Simple AWS-Based Cloud Solution for Online Shopping" vertex="1">
+          <mxGeometry height="30" width="775" x="55" y="150" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
